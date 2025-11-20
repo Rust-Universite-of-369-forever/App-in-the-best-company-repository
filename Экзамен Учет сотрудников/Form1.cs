@@ -25,7 +25,7 @@ namespace Экзамен_Учет_сотрудников
             _repository = new EmployeeRepository();
             LoadData();
         }
-        
+
         private void LoadData(string sortBy = "LastName")
         {
             try
@@ -93,7 +93,7 @@ namespace Экзамен_Учет_сотрудников
                 }
             }
         }
-    
+
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
             string sortBy = "LastName";
@@ -251,6 +251,7 @@ namespace Экзамен_Учет_сотрудников
         {
             SearchEmployees();
         }
+
         public void OpenWord()
         {
             try
@@ -272,5 +273,6 @@ namespace Экзамен_Учет_сотрудников
             OpenWord();
         }
     }
+
 }
 
