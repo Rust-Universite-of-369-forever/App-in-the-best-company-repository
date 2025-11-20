@@ -36,7 +36,10 @@
             this.SortComboBox = new System.Windows.Forms.ComboBox();
             this.BackupButton = new System.Windows.Forms.Button();
             this.SearchTextBox = new System.Windows.Forms.TextBox();
+<<<<<<< HEAD
             this.button1 = new System.Windows.Forms.Button();
+=======
+>>>>>>> b1e5904b3872746e4a9cd2ae01de0bc8bb22c831
             ((System.ComponentModel.ISupportInitialize)(this.EmployeesDataGrid)).BeginInit();
             this.SuspendLayout();
             // 
@@ -118,6 +121,7 @@
             this.SearchTextBox.TabIndex = 7;
             this.SearchTextBox.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
+<<<<<<< HEAD
             // button1
             // 
             this.button1.Location = new System.Drawing.Point(401, 478);
@@ -128,12 +132,17 @@
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click_1);
             // 
+=======
+>>>>>>> b1e5904b3872746e4a9cd2ae01de0bc8bb22c831
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(977, 568);
+<<<<<<< HEAD
             this.Controls.Add(this.button1);
+=======
+>>>>>>> b1e5904b3872746e4a9cd2ae01de0bc8bb22c831
             this.Controls.Add(this.SearchTextBox);
             this.Controls.Add(this.BackupButton);
             this.Controls.Add(this.SortComboBox);
@@ -161,7 +170,10 @@
         private System.Windows.Forms.ComboBox SortComboBox;
         private System.Windows.Forms.Button BackupButton;
         private System.Windows.Forms.TextBox SearchTextBox;
+<<<<<<< HEAD
         private System.Windows.Forms.Button button1;
+=======
+>>>>>>> b1e5904b3872746e4a9cd2ae01de0bc8bb22c831
     }
 }
 
