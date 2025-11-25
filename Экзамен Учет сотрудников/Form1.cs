@@ -13,10 +13,8 @@ using System.Threading.Tasks;
 using Экзамен_Учет_сотрудников.Data;
 using Экзамен_Учет_сотрудников.Model;
 using Экзамен_Учет_сотрудников.Repositories;
-<<<<<<< HEAD
 using System.Diagnostics;
-=======
->>>>>>> b1e5904b3872746e4a9cd2ae01de0bc8bb22c831
+
 namespace Экзамен_Учет_сотрудников
 {
     public partial class Form1 : Form
@@ -28,11 +26,7 @@ namespace Экзамен_Учет_сотрудников
             _repository = new EmployeeRepository();
             LoadData();
         }
-<<<<<<< HEAD
 
-=======
-        
->>>>>>> b1e5904b3872746e4a9cd2ae01de0bc8bb22c831
         private void LoadData(string sortBy = "LastName")
         {
             try
@@ -100,11 +94,7 @@ namespace Экзамен_Учет_сотрудников
                 }
             }
         }
-<<<<<<< HEAD
 
-=======
-    
->>>>>>> b1e5904b3872746e4a9cd2ae01de0bc8bb22c831
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
             string sortBy = "LastName";
@@ -262,7 +252,6 @@ namespace Экзамен_Учет_сотрудников
         {
             SearchEmployees();
         }
-<<<<<<< HEAD
 
         public void OpenWord()
         {
@@ -285,9 +274,5 @@ namespace Экзамен_Учет_сотрудников
             OpenWord();
         }
     }
-
-=======
-    }
->>>>>>> b1e5904b3872746e4a9cd2ae01de0bc8bb22c831
 }
 
